@@ -1,1 +1,0 @@
-[início](https://github.com/camilaazuma/grupo-estudos/wiki)
